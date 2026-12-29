@@ -2,7 +2,7 @@
   "name": "xtz-250-project",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://andy-tello-20.github.io/landing-page-yamaha/",
+  "homepage": "https://andy-tello-20.github.io/yamaha-project/",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
