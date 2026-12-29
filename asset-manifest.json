@@ -1,22 +1,25 @@
 {
   "files": {
-    "main.css": "/yamaha-project/static/css/main.3ed0b2d0.css",
-    "main.js": "/yamaha-project/static/js/main.2661bfc5.js",
-    "static/media/DSC_0073-01.webp": "/yamaha-project/static/media/DSC_0073-01.71117964a9b07d21bab3.webp",
-    "static/media/DSC_0071-01.webp": "/yamaha-project/static/media/DSC_0071-01.7307ce850f1bdda70726.webp",
-    "static/media/DSC_0082-01.webp": "/yamaha-project/static/media/DSC_0082-01.2548aca37da12e8acca7.webp",
-    "static/media/DSC_0068-01.webp": "/yamaha-project/static/media/DSC_0068-01.04530d891aee7abd6093.webp",
-    "static/media/DSC_0080-01.webp": "/yamaha-project/static/media/DSC_0080-01.39d31935861b1faa4ce9.webp",
-    "static/media/DSC_0065-01.webp": "/yamaha-project/static/media/DSC_0065-01.876d26a7c500ac89552d.webp",
-    "static/media/yamaha-logo.png": "/yamaha-project/static/media/yamaha-logo.02986001c72a380d7bcc.png",
-    "static/media/DSC_0067-01.webp": "/yamaha-project/static/media/DSC_0067-01.41507a7269955cfe69de.webp",
-    "static/media/DSC_0075-01.webp": "/yamaha-project/static/media/DSC_0075-01.61af330cd27c94d85b74.webp",
+    "main.css": "/yamaha-project/static/css/main.0d6ad3a3.css",
+    "main.js": "/yamaha-project/static/js/main.b594236a.js",
+    "static/media/foto-0082.jpg": "/yamaha-project/static/media/foto-0082.29ebe80b0a5a55eb0d39.jpg",
+    "static/media/foto-0065.jpg": "/yamaha-project/static/media/foto-0065.9e5d6c763f35620fe2ba.jpg",
+    "static/media/foto-0068.jpg": "/yamaha-project/static/media/foto-0068.51a934d444d12940f443.jpg",
+    "static/media/foto-0080.jpg": "/yamaha-project/static/media/foto-0080.f1fdf102f1a055297cfd.jpg",
+    "static/media/foto-0067.jpg": "/yamaha-project/static/media/foto-0067.ca173f07178639500973.jpg",
+    "static/media/foto-0080b.jpg": "/yamaha-project/static/media/foto-0080b.76ef58070c34e0cc9251.jpg",
+    "static/media/foto-0069.jpg": "/yamaha-project/static/media/foto-0069.6e4f118182d95a7d4047.jpg",
+    "static/media/foto-0070.jpg": "/yamaha-project/static/media/foto-0070.9bd27c4d87e586c99916.jpg",
+    "static/media/foto-0073.jpg": "/yamaha-project/static/media/foto-0073.b62528ce314574249443.jpg",
+    "static/media/foto-0075.jpg": "/yamaha-project/static/media/foto-0075.d9c280bfc6012fdd5d23.jpg",
+    "static/media/foto-0071.jpg": "/yamaha-project/static/media/foto-0071.483ecfac9aa67dfa969e.jpg",
+    "static/media/yamaha-logo-trim.png": "/yamaha-project/static/media/yamaha-logo-trim.9ef43ba4bc6ec39e6a5a.png",
     "index.html": "/yamaha-project/index.html",
-    "main.3ed0b2d0.css.map": "/yamaha-project/static/css/main.3ed0b2d0.css.map",
-    "main.2661bfc5.js.map": "/yamaha-project/static/js/main.2661bfc5.js.map"
+    "main.0d6ad3a3.css.map": "/yamaha-project/static/css/main.0d6ad3a3.css.map",
+    "main.b594236a.js.map": "/yamaha-project/static/js/main.b594236a.js.map"
   },
   "entrypoints": [
-    "static/css/main.3ed0b2d0.css",
-    "static/js/main.2661bfc5.js"
+    "static/css/main.0d6ad3a3.css",
+    "static/js/main.b594236a.js"
   ]
 }
