@@ -1,23 +1,36 @@
 import "../styles/hero.css"
-import img1 from "../assets/DSC_0082-01.jpeg"
-import yamaha from "../assets/vecteezy_yamaha-logo-png-yamaha-icon-transparent-png_20975582.png"
+import yamahaLogo from "../assets/yamaha-logo-trim.png"
+import { moto, fotoPortada } from "../data/moto"
+
+const ESTADOS = {
+  disponible: "Disponible",
+  reservada: "Reservada",
+  vendida: "Vendida",
+}
 
 export default function Hero() {
+  const nombre = moto.modelo.replace("Yamaha ", "")
+
   return (
-    <section className="hero">
+    <header className="hero">
+      <img className="hero-bg" src={fotoPortada} alt={`${moto.modelo} ${moto.anio} ${moto.color.toLowerCase()}`} />
+      <div className="hero-shade" />
 
-<div className="nav">
-  <img className="yamaha-logo" src={yamaha} alt="" />
-  <h4>XTZ 250 - 2009</h4>
-</div>
-
-
-      <img src={img1} alt="Yamaha XTZ 250 2009" />
-      <div className="hero-overlay">
-        
-        <p>44.000 km · Lista para transferir</p>
-        <div className="price">$6.100.000</div>
+      <div className="hero-top">
+        <img className="yamaha-logo" src={yamahaLogo} alt="Yamaha" />
+        <span className={`badge badge-${moto.estadoVenta}`}>{ESTADOS[moto.estadoVenta]}</span>
       </div>
-    </section>
+
+      <div className="hero-content">
+        <p className="eyebrow">Yamaha · {moto.anio}</p>
+        <h1>{nombre}</h1>
+        <p className="price">{moto.precio}</p>
+        <ul className="chips">
+          <li>{moto.km} km</li>
+          <li>{moto.estado}</li>
+          {moto.ubicacion && <li>📍 {moto.ubicacion}</li>}
+        </ul>
+      </div>
+    </header>
   )
 }

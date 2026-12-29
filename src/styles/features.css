@@ -1,14 +1,35 @@
 .features {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 16px;
+  grid-template-columns: 1fr;
+  gap: 10px;
 }
 
-.card {
-  background-color: #0a0a0a;
-  color: #fff;
-  padding: 18px;
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
   border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(190, 187, 187, 0.08);
-  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.feature::before {
+  content: "✓";
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (min-width: 600px) {
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }

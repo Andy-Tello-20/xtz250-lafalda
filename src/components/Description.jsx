@@ -1,14 +1,11 @@
 import "../styles/description.css"
+import { moto } from "../data/moto"
 
 export default function Description() {
   return (
     <section className="section description">
       <h2>Descripción</h2>
-      <p>
-        Moto versátil ideal para ciudad y montaña. Muy bien cuidada.
-        Incluye accesorios que mejoran rendimiento y protección.
-        Lista para transferir.
-      </p>
+      <p>{moto.descripcion}</p>
     </section>
   )
 }

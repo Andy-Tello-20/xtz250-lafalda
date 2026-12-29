@@ -1,9 +1,6 @@
-.description  {
-  line-height: 1.6;
+.description p {
+  color: #d5d8dd;
   font-size: 16px;
-  background-color: #0a0a0a;
-  color: #fff;
-  padding: 10px;
-  border-radius: 12px;
-  margin: 0px 20px;
+  line-height: 1.7;
+  max-width: 62ch;
 }

@@ -1,29 +1,29 @@
 .cta {
   position: fixed;
-  bottom: 15px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 90%;
-  max-width: 500px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  padding: 24px var(--pad) calc(14px + env(safe-area-inset-bottom));
+  background: linear-gradient(to top, var(--bg) 40%, rgba(10, 10, 10, 0));
+  pointer-events: none;
+  transition: transform 0.25s, opacity 0.25s;
 }
 
-.cta a {
-  display: block;
-  background: #25D366;
-  color: white;
-  text-align: center;
-  padding: 15px;
-  border-radius: 12px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 18px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+.cta .btn {
+  width: 100%;
+  max-width: 460px;
+  pointer-events: auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
 }
 
-@media (min-width: 768px) {
-  .cta {
-    position: static;
-    transform: none;
-    margin-top: 40px;
-  }
+.cta-hidden {
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+.cta-hidden .btn {
+  pointer-events: none;
 }
