@@ -1,25 +1,25 @@
 {
   "files": {
-    "main.css": "/yamaha-project/static/css/main.0d6ad3a3.css",
-    "main.js": "/yamaha-project/static/js/main.b594236a.js",
-    "static/media/foto-0082.jpg": "/yamaha-project/static/media/foto-0082.29ebe80b0a5a55eb0d39.jpg",
-    "static/media/foto-0065.jpg": "/yamaha-project/static/media/foto-0065.9e5d6c763f35620fe2ba.jpg",
-    "static/media/foto-0068.jpg": "/yamaha-project/static/media/foto-0068.51a934d444d12940f443.jpg",
-    "static/media/foto-0080.jpg": "/yamaha-project/static/media/foto-0080.f1fdf102f1a055297cfd.jpg",
-    "static/media/foto-0067.jpg": "/yamaha-project/static/media/foto-0067.ca173f07178639500973.jpg",
-    "static/media/foto-0080b.jpg": "/yamaha-project/static/media/foto-0080b.76ef58070c34e0cc9251.jpg",
-    "static/media/foto-0069.jpg": "/yamaha-project/static/media/foto-0069.6e4f118182d95a7d4047.jpg",
-    "static/media/foto-0070.jpg": "/yamaha-project/static/media/foto-0070.9bd27c4d87e586c99916.jpg",
-    "static/media/foto-0073.jpg": "/yamaha-project/static/media/foto-0073.b62528ce314574249443.jpg",
-    "static/media/foto-0075.jpg": "/yamaha-project/static/media/foto-0075.d9c280bfc6012fdd5d23.jpg",
-    "static/media/foto-0071.jpg": "/yamaha-project/static/media/foto-0071.483ecfac9aa67dfa969e.jpg",
-    "static/media/yamaha-logo-trim.png": "/yamaha-project/static/media/yamaha-logo-trim.9ef43ba4bc6ec39e6a5a.png",
-    "index.html": "/yamaha-project/index.html",
-    "main.0d6ad3a3.css.map": "/yamaha-project/static/css/main.0d6ad3a3.css.map",
-    "main.b594236a.js.map": "/yamaha-project/static/js/main.b594236a.js.map"
+    "main.css": "/xtz250-lafalda/static/css/main.0d6ad3a3.css",
+    "main.js": "/xtz250-lafalda/static/js/main.43652c64.js",
+    "static/media/foto-0082.jpg": "/xtz250-lafalda/static/media/foto-0082.29ebe80b0a5a55eb0d39.jpg",
+    "static/media/foto-0065.jpg": "/xtz250-lafalda/static/media/foto-0065.9e5d6c763f35620fe2ba.jpg",
+    "static/media/foto-0068.jpg": "/xtz250-lafalda/static/media/foto-0068.51a934d444d12940f443.jpg",
+    "static/media/foto-0080.jpg": "/xtz250-lafalda/static/media/foto-0080.f1fdf102f1a055297cfd.jpg",
+    "static/media/foto-0067.jpg": "/xtz250-lafalda/static/media/foto-0067.ca173f07178639500973.jpg",
+    "static/media/foto-0080b.jpg": "/xtz250-lafalda/static/media/foto-0080b.76ef58070c34e0cc9251.jpg",
+    "static/media/foto-0069.jpg": "/xtz250-lafalda/static/media/foto-0069.6e4f118182d95a7d4047.jpg",
+    "static/media/foto-0070.jpg": "/xtz250-lafalda/static/media/foto-0070.9bd27c4d87e586c99916.jpg",
+    "static/media/foto-0073.jpg": "/xtz250-lafalda/static/media/foto-0073.b62528ce314574249443.jpg",
+    "static/media/foto-0075.jpg": "/xtz250-lafalda/static/media/foto-0075.d9c280bfc6012fdd5d23.jpg",
+    "static/media/foto-0071.jpg": "/xtz250-lafalda/static/media/foto-0071.483ecfac9aa67dfa969e.jpg",
+    "static/media/yamaha-logo-trim.png": "/xtz250-lafalda/static/media/yamaha-logo-trim.9ef43ba4bc6ec39e6a5a.png",
+    "index.html": "/xtz250-lafalda/index.html",
+    "main.0d6ad3a3.css.map": "/xtz250-lafalda/static/css/main.0d6ad3a3.css.map",
+    "main.43652c64.js.map": "/xtz250-lafalda/static/js/main.43652c64.js.map"
   },
   "entrypoints": [
     "static/css/main.0d6ad3a3.css",
-    "static/js/main.b594236a.js"
+    "static/js/main.43652c64.js"
   ]
 }
